@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  /* lavender / dusk sky */
+  --color-dusk-50: #f6f1f8;
+  --color-dusk-100: #e8dff0;
+  --color-dusk-200: #cdbfdb;
+  --color-dusk-400: #8f7aa3;
+  --color-dusk-700: #4a3a5e;
+  --color-dusk-900: #1c1530;
+
+  /* sunset glow */
+  --color-sunset-300: #f4b183;
+  --color-sunset-500: #e8794a;
+
+  /* neon lights */
+  --color-neon: #e85fb0;
+}
